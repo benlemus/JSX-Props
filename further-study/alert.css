@@ -1,0 +1,27 @@
+.alert-section {
+  display: flex;
+  justify-content: center;
+}
+
+.alert-container {
+  width: 50vw;
+  border: 2px solid;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  height: 35px;
+  margin-bottom: 15px;
+}
+
+.alert {
+  padding: 6px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.alert h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: white;
+  text-align: center;
+}

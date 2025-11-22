@@ -1,0 +1,16 @@
+.button-section {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.button-container {
+  margin: 10px;
+}
+
+.button-container button {
+  border-radius: 5px;
+  height: 30px;
+  width: 70px;
+  color: black;
+}
